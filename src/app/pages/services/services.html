@@ -1,0 +1,12 @@
+<h2>Services</h2>
+<input type="text" placeholder="Search..." (input)="onSearch($event)" class="search-box">
+
+<div class="grid">
+  <div *ngFor="let post of filteredPosts$ | async" class="card">
+    
+    <h3><span>#{{ post.id }}</span> {{ post.title }}</h3>
+    
+    <p>{{ post.body | truncate:100 }}</p> 
+    
+  </div>
+</div>
